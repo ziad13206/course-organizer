@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Course Organizer — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Course Organizer</a>
+    <button class="hamburger" aria-label="Toggle menu" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="courses.html">My Courses</a></li>
+        <li><a href="add-course.html">Add Course</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Your Academic<br>Life, Organized.</h1>
+      <p>Keep all your university courses, instructors, credit hours, and notes in one clean place.</p>
+      <div class="btn-group">
+        <a href="add-course.html" class="btn btn-primary">Add a Course</a>
+        <a href="courses.html" class="btn btn-secondary">My Courses</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ziad Hazem — FCAI 2026</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('main-nav').classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>

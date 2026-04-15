@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Courses — Course Organizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Course Organizer</a>
+    <button class="hamburger" aria-label="Toggle menu" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html" class="active">My Courses</a></li>
+        <li><a href="add-course.html">Add Course</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <h2>My Courses</h2>
+      <p>Spring 2026 — Faculty of Computers &amp; Artificial Intelligence</p>
+    </section>
+
+    <section class="table-section">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Course Name</th>
+            <th>Instructor</th>
+            <th>Credit Hours</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01</td>
+            <td class="course-name">Internet Technology</td>
+            <td>Dr. Ahmed Salem</td>
+            <td><span class="badge">3 hrs</span></td>
+            <td>HTML, CSS, JS</td>
+          </tr>
+          <tr>
+            <td>02</td>
+            <td class="course-name">Data Structures</td>
+            <td>Dr. Mona Farouk</td>
+            <td><span class="badge">3 hrs</span></td>
+            <td>Midterm: week 8</td>
+          </tr>
+          <tr>
+            <td>03</td>
+            <td class="course-name">Discrete Mathematics</td>
+            <td>Dr. Khaled Ibrahim</td>
+            <td><span class="badge">4 hrs</span></td>
+            <td>Logic &amp; Sets</td>
+          </tr>
+          <tr>
+            <td>04</td>
+            <td class="course-name">Statistics II</td>
+            <td>Dr. Sara Hassan</td>
+            <td><span class="badge">3 hrs</span></td>
+            <td>Probability focus</td>
+          </tr>
+          <tr>
+            <td>05</td>
+            <td class="course-name">Programming Languages</td>
+            <td>Dr. Mohamed Ali</td>
+            <td><span class="badge">2 hrs</span></td>
+            <td>C++ &amp; Python</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Ziad Hazem — FCAI 2026</p>
+  </footer>
+
+  <script>
+    function toggleNav() {
+      document.getElementById('main-nav').classList.toggle('open');
+    }
+  </script>
+
+</body>
+</html>
